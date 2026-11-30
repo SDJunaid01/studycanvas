@@ -1,0 +1,9 @@
+{
+  "name": "exclidraw-rea-workspace",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix studycanvas run dev",
+    "build": "npm --prefix studycanvas run build",
+    "preview": "npm --prefix studycanvas run preview"
+  }
+}

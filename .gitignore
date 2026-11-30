@@ -1,0 +1,4 @@
+.hallmark/
+node_modules/
+studycanvas/node_modules/
+studycanvas/dist/
